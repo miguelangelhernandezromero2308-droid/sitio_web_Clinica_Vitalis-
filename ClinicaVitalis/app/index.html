@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Vitalis</title>
+            <link rel="shortcut icon" type="image/x-icon" href="view/img/vitalisblan.png">
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      margin: 0;
+      background: #f4f4f4;
+      background-image: url("view/img/clinica.webp"); 
+      background-size: cover;
+      background-position: center;
+      color: #003f6b;
+    }
+
+    header {
+      background-color: #005b96;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #003f6b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    .nav-left, .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      background-color: #004f84;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+
+    }
+
+    .contenedor {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      box-shadow: 10px 10px 20px rgba(0.5, 0.5, 0.5, 0.5);
+    }
+
+    .servicios {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .servicio {
+      flex: 1 1 30%;
+      background: #e6f0fa;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    footer {
+      background-color: #003f6b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header style="position: relative;">
+    <img src="view/img/vitalis.png" style="position: absolute; top: 10px; left: 10px; height: 139px;">
+    <h1 style="text-align: center;">Clínica Vitalis</h1>
+    <p style="text-align: center;">Cuidando tu salud con excelencia y compromiso</p>
+  </header>
+  <nav>
+    <div class="nav-left">
+      <a href="#">Inicio</a>
+      <a href="view/login.php">Nosotros</a>
+      <a href="view/login.php">Servicios</a>
+      <a href="view/login.php">Citas</a>
+      <a href="view/ayuda.html">Soporte Guia</a>
+    </div>
+    <div class="nav-right">
+      <a href="view/login.php">Iniciar sesión</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Atención médica integral 24/7</h1>
+    <p><h2>Tu salud es nuestra prioridad</h2></p>
+  </div>
+
+  <div class="contenedor">
+    <h2>Servicios Destacados</h2>
+    <div class="servicios">
+      <div class="servicio">
+        <h3>Emergencias</h3>
+        <p>Atención inmediata con personal altamente calificado.</p>
+      </div>
+      <div class="servicio">
+        <h3>Consulta Externa</h3>
+        <p>Especialistas en múltiples áreas de la salud.</p>
+      </div>
+      <div class="servicio">
+        <h3>Laboratorio</h3>
+        <p>Pruebas clínicas rápidas y confiables.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Clínica Vitalis. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

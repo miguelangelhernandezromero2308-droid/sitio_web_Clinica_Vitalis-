@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiénes Somos - Clínica Vitalis</title>
+            <link rel="shortcut icon" type="image/x-icon" href="../img/vitalisblan.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      height: 50px;
+    }
+
+    .navbar h1 {
+      font-size: 26px;
+      color: #ffffff;
+      margin: 0;
+      flex-grow: 1;
+      text-align: left;
+      padding-left: 20px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      background-color: transparent;
+      color: #ffffff;
+      font-weight: 600;
+      margin-right: 10px;
+      font-size: 16px;
+    }
+
+    .intro {
+      margin-top: 25px;
+    }
+
+    .intro h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .subtitulo {
+      font-size: 16px;
+      color: #2e64a1;
+    }
+
+    .contenido {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    .contenido h3 {
+      color: #003e73;
+      font-size: 22px;
+      margin-top: 30px;
+    }
+
+    .contenido p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar h1 {
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      .intro h2 {
+        font-size: 28px;
+        color: #f4f4f4;
+      }
+    }
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .servicio {
+      background-color: #e0f2ff;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .servicio:hover {
+      transform: translateY(-5px);
+    }
+
+    .servicio h3 {
+      color: #ffffff;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .servicio p {
+      font-size: 1rem;
+      color: #444;
+    }
+        body {
+      font-family: 'Times New Roman', Times, serif;
+      margin: 0;
+      background: #f4f4f4;
+      background-image: url("../img/clinica.webp"); 
+      background-size: cover;
+      background-position: center;
+      color: #003f6b;
+    }
+
+    header {
+      background-color: #005b96;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      height: 120px;
+    }
+
+    nav {
+      background-color: #003f6b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    .nav-left, .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      background-color: #004f84;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+
+    }
+
+    .contenedor {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      box-shadow: 10px 10px 20px rgba(0.5, 0.5, 0.5, 0.5);
+    }
+
+    .servicios {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .servicio {
+      flex: 1 1 30%;
+      background: #e6f0fa;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    footer {
+      background-color: #003f6b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 352px;
+    }
+    .nav-right{
+      color: #f4f4f4;
+    }
+
+    .intro{
+      background-color: #005b96;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      height: 180px;
+                  margin: 0px 0px 0 auto;
+      
+    }
+  </style>
+</head>
+<body>
+    <div class="intro">
+      <header style="position: relative;">
+    <img src="../img/vitalis.png" style="position: absolute; top: -8px; left: 1px; height: 140px;">
+      <h2>Contacto</h2>
+      <p class="subtitulo" style="color: #f4f4f4;">Clínica Vitalis: Cuidando tu Bienestar con Profesionalismo y Cercanía</p>
+    </div>
+      <nav>
+    <div class="nav-left">
+      <a href="../menu_paciente.php">Inicio</a>
+      <a href="../menus/nosotros.html">Nosotros</a>
+      <a href="../menus/paciente_servicios.php">Servicios</a>
+      <a href="../menus/paciente_turnos.php">Mis Turno</a>
+      <a href="#">Contacto</a>
+      <a href="help.html">Soporte Guia</a>
+    </div>
+  </nav>
+  <main class="contenido">
+<h3>Contacto:</h3>
+    <p>Si tienes alguna problema o duda, contactate con nosotros al siguiente correo.<p>
+    <link>clinicavitalisco@gmail.com</link>
+    <p></p>
+  </main>
+  <footer>
+    &copy; 2025 Clínica Vitalis. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
